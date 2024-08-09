@@ -13,7 +13,8 @@ I like listening to music.
 
 
 
-<h3>Visit to the Natural History Museum Los Angeles County<br><img src="image2.jpg" alt="photo2"></h3>
+<h3>Visit to the Natural History Museum Los Angeles County</h3>
+
 <img src="image1.jpg" alt="photo">
 <img src="image3.jpg" alt="photo3">
 <img src="image4.jpg" alt="photo4">
