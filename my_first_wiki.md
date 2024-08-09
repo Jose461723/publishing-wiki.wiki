@@ -14,7 +14,7 @@ I like listening to music.
 
 
 <h3>Visit to the Natural History Museum Los Angeles County</h3>
-
+![](image1.jpg)
 <img src="image1.jpg" alt="photo">
 <img src="image3.jpg" alt="photo3">
 <img src="image4.jpg" alt="photo4">
