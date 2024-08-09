@@ -1,34 +1,3 @@
-<!DOCTYPE html>
-<html>
-
-<head>
-<meta charset="utf-8"
-<title><h1>My First Wiki</h1></title>
-
-<style>
-body {
-	background-color: MediumSeaGreen;
-	margin: 0 10%;
-	}
-	h1 {
-		text-align: center;
-		font-family: serif;
-		font-weight: normal;
-		text-transform: uppercase;
-		border-bottom; 1px solid #57b1dc;
-		margin-top: 30px;
-		}
-	h2 {
-		color: #d1633c;
-		font-size: 1em;
-		}
-</style>
-
-</style>
-
-</head>
-<body>
-
 <h2>About this wiki</h2>
 
 <P>I'm using this space to practice GitHub. It's like a website where I can add to a project without 
