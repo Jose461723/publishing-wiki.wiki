@@ -14,9 +14,13 @@ I like listening to music.
 
 
 <h3>Visit to the Natural History Museum Los Angeles County</h3>
+
 ![](https://github.com/Jose461723/publishing-wiki/blob/main/image2.jpg)
+
 ![](https://github.com/Jose461723/publishing-wiki/blob/main/image1.jpg)
+
 ![](https://github.com/Jose461723/publishing-wiki/blob/main/image3.jpg)
+
 ![](https://github.com/Jose461723/publishing-wiki/blob/main/image4.jpg)
 
 </body>
